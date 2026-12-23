@@ -12,3 +12,4 @@ order your favourite meals
 Zomato saves your time
 food delivery  made simple
 enjoy your food
+Zomato uses advanced technology and data analytics to understand customer preferences and improve food recommendations.
