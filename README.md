@@ -14,3 +14,4 @@ food delivery  made simple
 enjoy your food
 Zomato uses advanced technology and data analytics to understand customer preferences and improve food recommendations.
 It connects restaurants, delivery partners, and customers through a digital platform.
+Zomato uses real-time tracking, AI-driven insights, and customer feedback to improve operational efficiency and user experience.
